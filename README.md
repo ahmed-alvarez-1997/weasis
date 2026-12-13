@@ -123,3 +123,4 @@ Yes. Drag a viewport to a second display, or use the layout selector to split th
 Weasis is developed by the Weasis Team and distributed under the open-source LGPL license. DICOM is a registered trademark of the National Electrical Manufacturers Association. Windows is a trademark of Microsoft Corporation.
 
 <!-- m:96964be9b6 -->
+
